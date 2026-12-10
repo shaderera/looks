@@ -1,0 +1,39 @@
+# Shaderera looks
+
+Looks for [Shaderera](https://github.com/shaderera/shaderera): finished appearances you pick by
+eye, such as a warm film negative or a tungsten night, and apply to a film, footage, a three.js
+scene or a still.
+
+A look is data, not code: settings and files (a LUT, a curve) for the plugins it requires, and a
+preview rendered by those plugins. `npx shaderera add <look>` adds the plugins and copies the
+look's files into your project, where they are yours to change. Adding a look changes nothing
+until your film's code calls it. See
+[ADR 0026](https://github.com/shaderera/shaderera/blob/main/docs/adr/0026-looks.md).
+
+There are no looks here yet. The first one is
+[shaderera#842](https://github.com/shaderera/shaderera/issues/842).
+
+## Layout
+
+One folder per look, named by its result (`warm-negative`, never a film stock or brand):
+
+```
+warm-negative/
+  shaderera.item.json   type "look", licence, source, requires
+  README.md             what it does, its input space, where it goes in render(t)
+  ...                   its data files: settings, .cube or Hald LUTs
+```
+
+## Licences
+
+There is no single licence for this repository. Each look names its own in `licence`, and in
+`source` where it came from: the upstream at a pinned revision, with its terms and attribution.
+Looks made by the Shaderera team are MIT. A look built from someone else's work keeps that work's
+licence (CC BY-SA stays CC BY-SA) and says what was changed.
+
+A source becomes a look only when its licence is known and allows redistribution. LUTs whose
+licence forbids redistribution or resale, and camera makers' own LUTs, are not here: bring them
+into your project yourself and apply them with the `color-lut` plugin.
+
+Film stock names appear only as "inspired by" in a look's tags and description. Looks are
+unofficial; no film maker made or endorses them.
