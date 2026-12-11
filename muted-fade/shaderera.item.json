@@ -1,0 +1,30 @@
+{
+  "name": "muted-fade",
+  "type": "look",
+  "title": "Muted fade",
+  "description": "A faded, muted creative grade look. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "creative",
+    "faded",
+    "muted",
+    "haldclut",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/NatronGitHub/clut/blob/af7b50d4caf6244fb6895a647f5b6a84efe7931a/various/muted_fade.png",
+    "terms": "CC BY-SA 4.0. HaldCLUT by Pat David and the RawTherapee film simulation contributors (NatronGitHub/clut), unchanged. Not made or endorsed by any film maker."
+  },
+  "files": [
+    "looks/muted-fade.json",
+    "looks/muted-fade.png"
+  ]
+}

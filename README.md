@@ -10,8 +10,11 @@ look's files into your project, where they are yours to change. Adding a look ch
 until your film's code calls it. See
 [ADR 0026](https://github.com/shaderera/shaderera/blob/main/docs/adr/0026-looks.md).
 
-There are no looks here yet. The first one is
-[shaderera#842](https://github.com/shaderera/shaderera/issues/842).
+`warm-negative` is made by the Shaderera team (MIT). The other 347 are the HaldCLUTs of Pat David's
+film simulation collection ([NatronGitHub/clut](https://github.com/NatronGitHub/clut), CC BY-SA 4.0),
+one look each, unchanged, made by `tools/import-clut.mjs` (`node tools/import-clut.mjs <clut>
+<shaderera>`), which names each by what it is and how its LUT measures; `tools/clut-looks.tsv` lists
+them with the stock each resembles.
 
 ## Layout
 
