@@ -1,0 +1,348 @@
+name	source	maker	stock	warmth	contrast	black	saturation
+mono-100	bw/agfa_apx_100.png	Agfa	APX 100	0.000	0.525	0.020	0.000
+mono-punchy-25	bw/agfa_apx_25.png	Agfa	APX 25	0.000	0.592	0.024	0.000
+mono-punchy-1600	bw/fuji_neopan_1600.png	Fujifilm	Neopan 1600	0.000	0.624	0.024	0.000
+mono-100-2	bw/fuji_neopan_acros_100.png	Fujifilm	Neopan Acros 100	0.000	0.510	0.027	0.000
+mono-100-3	bw/ilford_delta_100.png	Ilford	Delta 100	0.000	0.545	0.020	0.000
+mono-3200	bw/ilford_delta_3200.png	Ilford	Delta 3200	0.000	0.522	0.031	0.000
+mono-400	bw/ilford_delta_400.png	Ilford	Delta 400	0.000	0.541	0.039	0.000
+mono-125	bw/ilford_fp4_plus_125.png	Ilford	FP4 Plus 125	0.000	0.514	0.035	0.000
+mono-punchy-400	bw/ilford_hp5_plus_400.png	Ilford	HP5 Plus 400	0.000	0.635	0.012	0.000
+mono-punchy-800	bw/ilford_hps_800.png	Ilford	HPS 800	0.000	0.639	0.012	0.000
+mono-50	bw/ilford_pan_f_plus_50.png	Ilford	PAN F Plus 50	0.000	0.557	0.020	0.000
+mono	bw/ilford_xp2.png	Ilford	XP2	0.000	0.533	0.027	0.000
+mono-400-2	bw/kodak_bw_400_cn.png	Kodak	BW 400 CN	0.000	0.525	0.020	0.000
+mono-punchy	bw/kodak_hie_(hs_infra).png	Kodak	HIE (HS Infra)	0.000	0.608	0.012	0.000
+mono-100-4	bw/kodak_t-max_100.png	Kodak	T-Max 100	0.000	0.533	0.004	0.000
+mono-punchy-3200	bw/kodak_t-max_3200.png	Kodak	T-Max 3200	0.000	0.612	0.012	0.000
+mono-400-3	bw/kodak_t-max_400.png	Kodak	T-Max 400	0.000	0.576	0.031	0.000
+mono-400-4	bw/kodak_tri-x_400.png	Kodak	Tri-X 400	0.000	0.522	0.039	0.000
+mono-soft-664	bw/polaroid_664.png	Polaroid	664	0.000	0.400	0.027	0.000
+mono-667	bw/polaroid_667.png	Polaroid	667	0.000	0.557	0.027	0.000
+mono-672	bw/polaroid_672.png	Polaroid	672	0.000	0.549	0.012	0.000
+mono-punchy-400-2	bw/rollei_ir_400.png	Rollei	IR 400	0.000	0.624	0.000	0.000
+mono-punchy-25-2	bw/rollei_ortho_25.png	Rollei	Ortho 25	0.000	0.682	0.000	0.000
+mono-100-5	bw/rollei_retro_100_tonal.png	Rollei	Retro 100 Tonal	0.000	0.549	0.059	0.000
+mono-punchy-80	bw/rollei_retro_80s.png	Rollei	Retro 80S	0.000	0.737	0.004	0.000
+slide-100	colorslide/agfa_precisa_100.png	Agfa	Precisa 100	-0.008	0.565	0.000	1.026
+slide-100-2	colorslide/fuji_astia_100f.png	Fujifilm	Astia 100F	0.004	0.499	0.022	0.972
+slide-punchy-100	colorslide/fuji_fp_100c.png	Fujifilm	FP 100C	0.004	0.602	0.016	1.088
+slide-100-3	colorslide/fuji_provia_100f.png	Fujifilm	Provia 100F	-0.004	0.531	0.052	1.114
+slide-400	colorslide/fuji_provia_400f.png	Fujifilm	Provia 400F	0.000	0.529	0.007	0.869
+slide-rich-400	colorslide/fuji_provia_400x.png	Fujifilm	Provia 400X	0.000	0.471	0.014	1.181
+slide-100-4	colorslide/fuji_sensia_100.png	Fujifilm	Sensia 100	-0.004	0.560	0.004	1.051
+slide-cool-rich-200	colorslide/fuji_superia_200_xpro.png	Fujifilm	Superia 200 Xpro	-0.678	0.456	0.001	1.538
+slide-rich-50	colorslide/fuji_velvia_50.png	Fujifilm	Velvia 50	-0.008	0.542	0.001	1.260
+slide-100-5	colorslide/generic_fuji_astia_100.png	Fujifilm	Astia 100	-0.004	0.520	0.000	1.096
+slide-rich-100	colorslide/generic_fuji_provia_100.png	Fujifilm	Provia 100	-0.004	0.565	0.025	1.288
+slide-punchy-rich-100	colorslide/generic_fuji_velvia_100.png	Fujifilm	Velvia 100	-0.008	0.616	0.036	1.609
+slide-punchy-rich-64	colorslide/generic_kodachrome_64.png			0.000	0.626	0.029	1.428
+slide-warm-punchy-rich-100	colorslide/generic_kodak_ektachrome_100_vs.png	Kodak	Ektachrome 100 VS	0.035	0.595	0.012	1.577
+slide-100-6	colorslide/kodak_e-100_gx_ektachrome_100.png	Kodak	E-100 GX Ektachrome 100	-0.020	0.535	0.018	0.949
+slide-100-7	colorslide/kodak_ektachrome_100_vs.png	Kodak	Ektachrome 100 VS	0.000	0.540	0.000	1.139
+slide-200	colorslide/kodak_elite_chrome_200.png	Kodak	Elite Chrome 200	0.004	0.543	0.000	0.990
+slide-400-2	colorslide/kodak_elite_chrome_400.png	Kodak	Elite Chrome 400	0.004	0.543	0.000	1.008
+slide-rich-100-2	colorslide/kodak_elite_extracolor_100.png	Kodak	Elite Extracolor 100	0.000	0.560	0.000	1.278
+slide-200-2	colorslide/kodak_kodachrome_200.png	Kodak	Kodachrome 200	0.008	0.518	0.017	0.817
+slide-cool-25	colorslide/kodak_kodachrome_25.png	Kodak	Kodachrome 25	-0.031	0.555	0.038	0.948
+slide-64	colorslide/kodak_kodachrome_64.png	Kodak	Kodachrome 64	-0.004	0.526	0.024	0.859
+slide-punchy-200	colorslide/lomography_x-pro_slide_200.png	Lomography	X-Pro Slide 200	-0.004	0.606	0.033	1.074
+slide-muted-669	colorslide/polaroid_669.png	Polaroid	669	0.004	0.559	0.006	0.717
+slide-punchy-690	colorslide/polaroid_690.png	Polaroid	690	0.012	0.595	0.000	1.111
+slide-muted	colorslide/polaroid_polachrome.png	Polaroid	Polachrome	0.012	0.538	0.027	0.569
+instant-cool-soft-faded	instant_consumer/polaroid_px-100uv+_cold.png	Polaroid	PX-100UV+ Cold	-0.012	0.399	0.256	0.062
+instant-cool-soft-faded-muted-plus3	instant_consumer/polaroid_px-100uv+_cold_+++.png	Polaroid	PX-100UV+ Cold +++	0.012	0.333	0.405	0.119
+instant-cool-soft-faded-plus2	instant_consumer/polaroid_px-100uv+_cold_++.png	Polaroid	PX-100UV+ Cold ++	-0.016	0.331	0.417	0.062
+instant-cool-soft-faded-plus1	instant_consumer/polaroid_px-100uv+_cold_+.png	Polaroid	PX-100UV+ Cold +	-0.012	0.377	0.288	0.062
+instant-cool-minus2	instant_consumer/polaroid_px-100uv+_cold_--.png	Polaroid	PX-100UV+ Cold --	-0.004	0.453	0.042	0.056
+instant-cool-faded-minus1	instant_consumer/polaroid_px-100uv+_cold_-.png	Polaroid	PX-100UV+ Cold -	-0.008	0.461	0.130	0.051
+instant-warm-soft-faded	instant_consumer/polaroid_px-100uv+_warm.png	Polaroid	PX-100UV+ Warm	0.012	0.401	0.275	0.057
+instant-warm-soft-faded-muted-plus3	instant_consumer/polaroid_px-100uv+_warm_+++.png	Polaroid	PX-100UV+ Warm +++	0.075	0.290	0.405	0.203
+instant-warm-soft-faded-plus2	instant_consumer/polaroid_px-100uv+_warm_++.png	Polaroid	PX-100UV+ Warm ++	0.027	0.295	0.398	0.072
+instant-warm-soft-faded-plus1	instant_consumer/polaroid_px-100uv+_warm_+.png	Polaroid	PX-100UV+ Warm +	0.012	0.379	0.319	0.044
+instant-warm-minus2	instant_consumer/polaroid_px-100uv+_warm_--.png	Polaroid	PX-100UV+ Warm --	0.027	0.444	0.008	0.072
+instant-warm-faded-minus1	instant_consumer/polaroid_px-100uv+_warm_-.png	Polaroid	PX-100UV+ Warm -	0.020	0.454	0.134	0.059
+instant-warm-faded-muted	instant_consumer/polaroid_px-680.png	Polaroid	PX-680	0.204	0.541	0.151	0.727
+instant-warm-faded-muted-plus2	instant_consumer/polaroid_px-680_++.png	Polaroid	PX-680 ++	0.184	0.479	0.284	0.735
+instant-warm-faded-muted-plus1	instant_consumer/polaroid_px-680_+.png	Polaroid	PX-680 +	0.204	0.497	0.202	0.722
+instant-warm-faded-minus2	instant_consumer/polaroid_px-680_--.png	Polaroid	PX-680 --	0.220	0.508	0.070	0.801
+instant-warm-faded-muted-minus1	instant_consumer/polaroid_px-680_-.png	Polaroid	PX-680 -	0.086	0.560	0.084	0.704
+instant-cool-faded-muted	instant_consumer/polaroid_px-680_cold.png	Polaroid	PX-680 Cold	0.067	0.526	0.216	0.737
+instant-cool-faded-muted-plus2	instant_consumer/polaroid_px-680_cold_++.png	Polaroid	PX-680 Cold ++	0.161	0.509	0.169	0.665
+instant-cool-faded-muted-plus2-2	instant_consumer/polaroid_px-680_cold_++_alt.png	Polaroid	PX-680 Cold ++ ALT	0.016	0.425	0.258	0.536
+instant-cool-faded-muted-plus1	instant_consumer/polaroid_px-680_cold_+.png	Polaroid	PX-680 Cold +	0.129	0.536	0.175	0.773
+instant-cool-muted-minus2	instant_consumer/polaroid_px-680_cold_--.png	Polaroid	PX-680 Cold --	0.106	0.518	0.000	0.685
+instant-cool-faded-muted-minus1	instant_consumer/polaroid_px-680_cold_-.png	Polaroid	PX-680 Cold -	0.075	0.556	0.085	0.703
+instant-warm-faded-muted-2	instant_consumer/polaroid_px-680_warm.png	Polaroid	PX-680 Warm	0.247	0.475	0.212	0.779
+instant-warm-faded-plus2	instant_consumer/polaroid_px-680_warm_++.png	Polaroid	PX-680 Warm ++	0.275	0.448	0.285	0.840
+instant-warm-faded-muted-plus1-2	instant_consumer/polaroid_px-680_warm_+.png	Polaroid	PX-680 Warm +	0.239	0.461	0.245	0.750
+instant-warm-minus2-2	instant_consumer/polaroid_px-680_warm_--.png	Polaroid	PX-680 Warm --	0.227	0.545	0.020	0.832
+instant-warm-faded-minus1-2	instant_consumer/polaroid_px-680_warm_-.png	Polaroid	PX-680 Warm -	0.239	0.511	0.139	0.868
+instant-warm-punchy-faded	instant_consumer/polaroid_px-70.png	Polaroid	PX-70	0.224	0.604	0.138	0.884
+instant-warm-soft-faded-plus3	instant_consumer/polaroid_px-70_+++.png	Polaroid	PX-70 +++	0.267	0.379	0.383	0.931
+instant-warm-faded-plus2-2	instant_consumer/polaroid_px-70_++.png	Polaroid	PX-70 ++	0.208	0.478	0.290	0.848
+instant-warm-faded-plus1	instant_consumer/polaroid_px-70_+.png	Polaroid	PX-70 +	0.220	0.565	0.234	0.891
+instant-warm-minus2-3	instant_consumer/polaroid_px-70_--.png	Polaroid	PX-70 --	0.243	0.572	0.000	0.899
+instant-warm-punchy-faded-minus1	instant_consumer/polaroid_px-70_-.png	Polaroid	PX-70 -	0.259	0.606	0.062	0.971
+instant-cool-punchy-faded-muted	instant_consumer/polaroid_px-70_cold.png	Polaroid	PX-70 Cold	0.075	0.649	0.130	0.768
+instant-cool-faded-muted-plus2-3	instant_consumer/polaroid_px-70_cold_++.png	Polaroid	PX-70 Cold ++	-0.169	0.477	0.304	0.650
+instant-cool-punchy-faded-muted-plus1	instant_consumer/polaroid_px-70_cold_+.png	Polaroid	PX-70 Cold +	-0.020	0.635	0.194	0.739
+instant-cool-punchy-minus2	instant_consumer/polaroid_px-70_cold_--.png	Polaroid	PX-70 Cold --	0.122	0.594	0.000	0.866
+instant-cool-punchy-faded-muted-minus1	instant_consumer/polaroid_px-70_cold_-.png	Polaroid	PX-70 Cold -	0.114	0.598	0.101	0.766
+instant-warm-punchy-faded-2	instant_consumer/polaroid_px-70_warm.png	Polaroid	PX-70 Warm	0.259	0.598	0.132	0.938
+instant-warm-faded-plus2-3	instant_consumer/polaroid_px-70_warm_++.png	Polaroid	PX-70 Warm ++	0.282	0.512	0.291	0.969
+instant-warm-punchy-faded-plus1	instant_consumer/polaroid_px-70_warm_+.png	Polaroid	PX-70 Warm +	0.255	0.625	0.171	0.995
+instant-warm-punchy-minus2	instant_consumer/polaroid_px-70_warm_--.png	Polaroid	PX-70 Warm --	0.251	0.628	0.000	0.917
+instant-warm-punchy-faded-minus1-2	instant_consumer/polaroid_px-70_warm_-.png	Polaroid	PX-70 Warm -	0.290	0.600	0.073	0.984
+instant-warm-soft-faded-rich	instant_consumer/polaroid_time_zero_(expired).png	Polaroid	Time Zero (expired)	0.514	0.295	0.390	1.304
+instant-warm-soft-faded-rich-plus2	instant_consumer/polaroid_time_zero_(expired)_++.png	Polaroid	Time Zero (expired) ++	0.573	0.196	0.538	1.374
+instant-warm-soft-faded-rich-plus1	instant_consumer/polaroid_time_zero_(expired)_+.png	Polaroid	Time Zero (expired) +	0.506	0.171	0.566	1.219
+instant-warm-minus3	instant_consumer/polaroid_time_zero_(expired)_---.png	Polaroid	Time Zero (expired) ---	0.302	0.556	0.046	1.041
+instant-warm-faded-rich-minus2	instant_consumer/polaroid_time_zero_(expired)_--.png	Polaroid	Time Zero (expired) --	0.376	0.547	0.108	1.206
+instant-warm-soft-faded-rich-minus1	instant_consumer/polaroid_time_zero_(expired)_-.png	Polaroid	Time Zero (expired) -	0.502	0.417	0.225	1.332
+instant-cool-soft-faded-2	instant_consumer/polaroid_time_zero_(expired)_cold.png	Polaroid	Time Zero (expired) Cold	0.400	0.299	0.411	1.028
+instant-cool-minus3	instant_consumer/polaroid_time_zero_(expired)_cold_---.png	Polaroid	Time Zero (expired) Cold ---	0.161	0.548	0.053	0.840
+instant-cool-faded-minus2	instant_consumer/polaroid_time_zero_(expired)_cold_--.png	Polaroid	Time Zero (expired) Cold --	0.314	0.540	0.128	1.103
+instant-cool-faded-minus1-2	instant_consumer/polaroid_time_zero_(expired)_cold_-.png	Polaroid	Time Zero (expired) Cold -	0.361	0.422	0.222	1.036
+instant-faded	instant_pro/fuji_fp-100c.png	Fujifilm	FP-100C	0.024	0.551	0.061	1.062
+instant-faded-plus3	instant_pro/fuji_fp-100c_+++.png	Fujifilm	FP-100C +++	-0.012	0.459	0.276	0.915
+instant-warm-faded-rich-plus2	instant_pro/fuji_fp-100c_++.png	Fujifilm	FP-100C ++	0.051	0.579	0.169	1.234
+instant-warm-faded-plus2-4	instant_pro/fuji_fp-100c_++_alt.png	Fujifilm	FP-100C ++ ALT	0.067	0.480	0.221	0.894
+instant-warm-punchy-faded-rich-plus1	instant_pro/fuji_fp-100c_+.png	Fujifilm	FP-100C +	0.047	0.588	0.063	1.165
+instant-warm-minus2-4	instant_pro/fuji_fp-100c_--.png	Fujifilm	FP-100C --	0.047	0.565	0.003	1.119
+instant-warm-minus1	instant_pro/fuji_fp-100c_-.png	Fujifilm	FP-100C -	0.039	0.578	0.027	1.145
+instant-cool	instant_pro/fuji_fp-100c_cool.png	Fujifilm	FP-100C Cool	-0.027	0.539	0.047	1.011
+instant-cool-faded-plus2	instant_pro/fuji_fp-100c_cool_++.png	Fujifilm	FP-100C Cool ++	-0.020	0.558	0.139	1.069
+instant-cool-punchy-faded-plus1	instant_pro/fuji_fp-100c_cool_+.png	Fujifilm	FP-100C Cool +	-0.027	0.584	0.068	1.114
+instant-cool-rich-minus2	instant_pro/fuji_fp-100c_cool_--.png	Fujifilm	FP-100C Cool --	0.039	0.569	0.000	1.247
+instant-cool-minus1	instant_pro/fuji_fp-100c_cool_-.png	Fujifilm	FP-100C Cool -	0.012	0.570	0.019	1.124
+instant-warm-punchy-faded-3	instant_pro/fuji_fp-100c_negative.png	Fujifilm	FP-100C Negative	0.039	0.631	0.093	0.899
+instant-warm-faded-plus3	instant_pro/fuji_fp-100c_negative_+++.png	Fujifilm	FP-100C Negative +++	0.102	0.557	0.166	0.828
+instant-warm-faded-plus2-5	instant_pro/fuji_fp-100c_negative_++.png	Fujifilm	FP-100C Negative ++	0.067	0.573	0.172	0.886
+instant-warm-faded-plus2-6	instant_pro/fuji_fp-100c_negative_++_alt.png	Fujifilm	FP-100C Negative ++ ALT	0.122	0.566	0.162	0.897
+instant-punchy-faded-plus1	instant_pro/fuji_fp-100c_negative_+.png	Fujifilm	FP-100C Negative +	0.027	0.650	0.081	0.905
+instant-warm-faded-minus2-2	instant_pro/fuji_fp-100c_negative_--.png	Fujifilm	FP-100C Negative --	0.043	0.546	0.063	0.915
+instant-warm-faded-muted-minus1-2	instant_pro/fuji_fp-100c_negative_-.png	Fujifilm	FP-100C Negative -	0.035	0.566	0.089	0.791
+instant-punchy-faded	instant_pro/fuji_fp-3000b.png	Fujifilm	FP-3000B	0.000	0.580	0.086	0.000
+instant-faded-plus3-2	instant_pro/fuji_fp-3000b_+++.png	Fujifilm	FP-3000B +++	0.000	0.471	0.318	0.000
+instant-faded-plus2	instant_pro/fuji_fp-3000b_++.png	Fujifilm	FP-3000B ++	0.000	0.545	0.216	0.000
+instant-punchy-faded-plus1-2	instant_pro/fuji_fp-3000b_+.png	Fujifilm	FP-3000B +	0.000	0.627	0.114	0.000
+instant-minus2	instant_pro/fuji_fp-3000b_--.png	Fujifilm	FP-3000B --	0.000	0.494	0.031	0.000
+instant-minus1	instant_pro/fuji_fp-3000b_-.png	Fujifilm	FP-3000B -	0.000	0.537	0.027	0.000
+instant-punchy-faded-2	instant_pro/fuji_fp-3000b_hc.png	Fujifilm	FP-3000B HC	0.000	0.655	0.082	0.000
+instant-punchy	instant_pro/fuji_fp-3000b_negative.png	Fujifilm	FP-3000B Negative	0.000	0.580	0.055	0.000
+instant-faded-plus3-3	instant_pro/fuji_fp-3000b_negative_+++.png	Fujifilm	FP-3000B Negative +++	0.000	0.459	0.122	0.000
+instant-faded-plus2-2	instant_pro/fuji_fp-3000b_negative_++.png	Fujifilm	FP-3000B Negative ++	0.000	0.565	0.114	0.000
+instant-punchy-plus1	instant_pro/fuji_fp-3000b_negative_+.png	Fujifilm	FP-3000B Negative +	0.000	0.639	0.043	0.000
+instant-minus2-2	instant_pro/fuji_fp-3000b_negative_--.png	Fujifilm	FP-3000B Negative --	0.000	0.529	0.035	0.000
+instant-faded-minus1	instant_pro/fuji_fp-3000b_negative_-.png	Fujifilm	FP-3000B Negative -	0.000	0.569	0.063	0.000
+instant-faded-2	instant_pro/fuji_fp-3000b_negative_early.png	Fujifilm	FP-3000B Negative Early	0.000	0.553	0.176	0.000
+instant-punchy-665	instant_pro/polaroid_665.png	Polaroid	665	0.000	0.592	0.051	0.000
+instant-punchy-faded-665-plus2	instant_pro/polaroid_665_++.png	Polaroid	665 ++	0.000	0.643	0.141	0.000
+instant-punchy-faded-665-plus1	instant_pro/polaroid_665_+.png	Polaroid	665 +	0.000	0.651	0.078	0.000
+instant-665-minus2	instant_pro/polaroid_665_--.png	Polaroid	665 --	0.000	0.514	0.047	0.000
+instant-faded-665-minus1	instant_pro/polaroid_665_-.png	Polaroid	665 -	0.000	0.514	0.067	0.000
+instant-faded-665	instant_pro/polaroid_665_negative.png	Polaroid	665 Negative	0.000	0.545	0.075	0.000
+instant-soft-faded-665-plus1	instant_pro/polaroid_665_negative_+.png	Polaroid	665 Negative +	0.000	0.412	0.204	0.000
+instant-665-minus1	instant_pro/polaroid_665_negative_-.png	Polaroid	665 Negative -	0.000	0.522	0.027	0.000
+instant-punchy-665-2	instant_pro/polaroid_665_negative_hc.png	Polaroid	665 Negative HC	0.000	0.592	0.016	0.000
+instant-muted-669	instant_pro/polaroid_669.png	Polaroid	669	0.004	0.559	0.006	0.717
+instant-faded-muted-669-plus3	instant_pro/polaroid_669_+++.png	Polaroid	669 +++	-0.027	0.477	0.247	0.686
+instant-faded-muted-669-plus2	instant_pro/polaroid_669_++.png	Polaroid	669 ++	-0.024	0.491	0.206	0.729
+instant-cool-faded-669-plus1	instant_pro/polaroid_669_+.png	Polaroid	669 +	-0.090	0.555	0.147	0.864
+instant-669-minus2	instant_pro/polaroid_669_--.png	Polaroid	669 --	-0.004	0.563	0.003	1.065
+instant-punchy-faded-rich-669-minus1	instant_pro/polaroid_669_-.png	Polaroid	669 -	-0.027	0.599	0.119	1.158
+instant-cool-punchy-faded-669	instant_pro/polaroid_669_cold.png	Polaroid	669 Cold	-0.125	0.600	0.158	0.884
+instant-cool-faded-669-plus1-2	instant_pro/polaroid_669_cold_+.png	Polaroid	669 Cold +	-0.129	0.567	0.197	0.825
+instant-cool-muted-669-minus2	instant_pro/polaroid_669_cold_--.png	Polaroid	669 Cold --	-0.125	0.565	0.027	0.775
+instant-cool-punchy-faded-669-minus1	instant_pro/polaroid_669_cold_-.png	Polaroid	669 Cold -	-0.122	0.587	0.082	0.830
+instant-punchy-690	instant_pro/polaroid_690.png	Polaroid	690	0.012	0.595	0.000	1.111
+instant-warm-faded-690-plus2	instant_pro/polaroid_690_++.png	Polaroid	690 ++	0.047	0.463	0.275	1.039
+instant-faded-rich-690-plus1	instant_pro/polaroid_690_+.png	Polaroid	690 +	-0.004	0.569	0.075	1.297
+instant-punchy-rich-690-minus2	instant_pro/polaroid_690_--.png	Polaroid	690 --	-0.008	0.585	0.001	1.302
+instant-punchy-rich-690-minus1	instant_pro/polaroid_690_-.png	Polaroid	690 -	-0.012	0.608	0.026	1.355
+instant-cool-faded-rich-690	instant_pro/polaroid_690_cold.png	Polaroid	690 Cold	-0.075	0.573	0.104	1.392
+instant-cool-faded-690-plus2	instant_pro/polaroid_690_cold_++.png	Polaroid	690 Cold ++	-0.110	0.465	0.292	1.052
+instant-cool-faded-rich-690-plus1	instant_pro/polaroid_690_cold_+.png	Polaroid	690 Cold +	-0.106	0.573	0.168	1.361
+instant-cool-690-minus2	instant_pro/polaroid_690_cold_--.png	Polaroid	690 Cold --	-0.086	0.513	0.006	1.139
+instant-cool-faded-rich-690-minus1	instant_pro/polaroid_690_cold_-.png	Polaroid	690 Cold -	-0.078	0.541	0.061	1.185
+instant-warm-punchy-faded-rich-690	instant_pro/polaroid_690_warm.png	Polaroid	690 Warm	0.047	0.599	0.083	1.342
+instant-warm-faded-690-plus2-2	instant_pro/polaroid_690_warm_++.png	Polaroid	690 Warm ++	0.125	0.498	0.303	1.075
+instant-warm-punchy-faded-rich-690-plus1	instant_pro/polaroid_690_warm_+.png	Polaroid	690 Warm +	0.078	0.591	0.161	1.304
+instant-warm-rich-690-minus2	instant_pro/polaroid_690_warm_--.png	Polaroid	690 Warm --	0.047	0.512	0.000	1.162
+instant-warm-punchy-rich-690-minus1	instant_pro/polaroid_690_warm_-.png	Polaroid	690 Warm -	0.043	0.584	0.030	1.250
+negative-punchy-rich-100	negative_color/agfa_ultra_color_100.png	Agfa	Ultra Color 100	0.000	0.589	0.000	1.425
+negative-punchy-rich-200	negative_color/agfa_vista_200.png	Agfa	Vista 200	0.000	0.602	0.010	1.307
+negative-200	negative_color/fuji_superia_200.png	Fujifilm	Superia 200	0.000	0.511	0.011	1.098
+negative-muted-1600	negative_color/fuji_superia_hg_1600.png	Fujifilm	Superia HG 1600	0.008	0.445	0.031	0.784
+negative-100	negative_color/fuji_superia_reala_100.png	Fujifilm	Superia Reala 100	0.004	0.470	0.024	1.036
+negative-800	negative_color/fuji_superia_x-tra_800.png	Fujifilm	Superia X-Tra 800	0.000	0.445	0.036	0.956
+negative-warm-punchy-rich-100	negative_color/kodak_elite_100_xpro.png	Kodak	Elite 100 Xpro	0.082	0.662	0.000	1.456
+negative-200-2	negative_color/kodak_elite_color_200.png	Kodak	Elite Color 200	0.004	0.566	0.018	1.000
+negative-rich-400	negative_color/kodak_elite_color_400.png	Kodak	Elite Color 400	-0.008	0.530	0.009	1.165
+negative-160	negative_color/kodak_portra_160_nc.png	Kodak	Portra 160 NC	-0.008	0.488	0.016	0.969
+negative-160-2	negative_color/kodak_portra_160_vc.png	Kodak	Portra 160 VC	0.004	0.487	0.000	1.002
+negative-warm-100	negative_color/lomography_redscale_100.png	Lomography	Redscale 100	0.098	0.575	0.009	0.840
+negative-warm-160	negative_new/fuji_160c.png	Fujifilm	160C	0.043	0.526	0.027	1.029
+negative-warm-faded-160-plus2	negative_new/fuji_160c_++.png	Fujifilm	160C ++	0.051	0.500	0.068	0.938
+negative-warm-160-plus1	negative_new/fuji_160c_+.png	Fujifilm	160C +	0.067	0.512	0.014	0.949
+negative-warm-160-minus1	negative_new/fuji_160c_-.png	Fujifilm	160C -	0.047	0.465	0.000	0.894
+negative-warm-400	negative_new/fuji_400h.png	Fujifilm	400H	0.035	0.524	0.018	1.003
+negative-warm-faded-400-plus2	negative_new/fuji_400h_++.png	Fujifilm	400H ++	0.059	0.507	0.078	1.033
+negative-warm-faded-400-plus1	negative_new/fuji_400h_+.png	Fujifilm	400H +	0.031	0.518	0.072	0.998
+negative-warm-400-minus1	negative_new/fuji_400h_-.png	Fujifilm	400H -	0.031	0.468	0.004	0.864
+negative-warm-800	negative_new/fuji_800z.png	Fujifilm	800Z	0.055	0.535	0.041	0.951
+negative-warm-faded-800-plus2	negative_new/fuji_800z_++.png	Fujifilm	800Z ++	0.067	0.507	0.128	0.998
+negative-warm-faded-800-plus1	negative_new/fuji_800z_+.png	Fujifilm	800Z +	0.043	0.517	0.106	0.975
+negative-warm-800-minus1	negative_new/fuji_800z_-.png	Fujifilm	800Z -	0.039	0.469	0.005	0.861
+negative-punchy-faded	negative_new/fuji_ilford_hp5.png	Ilford	HP5	0.000	0.588	0.063	0.000
+negative-faded-plus2	negative_new/fuji_ilford_hp5_++.png	Ilford	HP5 ++	0.000	0.553	0.192	0.000
+negative-faded-plus1	negative_new/fuji_ilford_hp5_+.png	Ilford	HP5 +	0.000	0.529	0.153	0.000
+negative-minus1	negative_new/fuji_ilford_hp5_-.png	Ilford	HP5 -	0.000	0.541	0.031	0.000
+negative-160-3	negative_new/kodak_portra_160.png	Kodak	Portra 160	0.020	0.523	0.017	0.892
+negative-faded-160-plus2	negative_new/kodak_portra_160_++.png	Kodak	Portra 160 ++	0.012	0.532	0.117	0.895
+negative-160-plus1	negative_new/kodak_portra_160_+.png	Kodak	Portra 160 +	0.012	0.523	0.048	0.922
+negative-muted-160-minus1	negative_new/kodak_portra_160_-.png	Kodak	Portra 160 -	0.004	0.464	0.032	0.766
+negative-400	negative_new/kodak_portra_400.png	Kodak	Portra 400	-0.020	0.565	0.020	1.098
+negative-faded-400-plus2	negative_new/kodak_portra_400_++.png	Kodak	Portra 400 ++	0.004	0.534	0.089	1.075
+negative-400-plus1	negative_new/kodak_portra_400_+.png	Kodak	Portra 400 +	0.016	0.522	0.056	1.023
+negative-400-minus1	negative_new/kodak_portra_400_-.png	Kodak	Portra 400 -	-0.008	0.504	0.000	0.961
+negative-rich-800	negative_new/kodak_portra_800.png	Kodak	Portra 800	0.012	0.579	0.043	1.379
+negative-faded-rich-800-plus2	negative_new/kodak_portra_800_++.png	Kodak	Portra 800 ++	-0.027	0.564	0.115	1.328
+negative-faded-rich-800-plus1	negative_new/kodak_portra_800_+.png	Kodak	Portra 800 +	0.012	0.569	0.076	1.356
+negative-rich-800-minus1	negative_new/kodak_portra_800_-.png	Kodak	Portra 800 -	0.027	0.534	0.043	1.188
+negative-punchy-faded-3200	negative_new/kodak_tmax_3200.png	Kodak	Tmax 3200	0.000	0.600	0.118	0.000
+negative-faded-3200-plus2	negative_new/kodak_tmax_3200_++.png	Kodak	Tmax 3200 ++	0.000	0.486	0.294	0.000
+negative-faded-3200-plus1	negative_new/kodak_tmax_3200_+.png	Kodak	Tmax 3200 +	0.000	0.545	0.224	0.000
+negative-3200-minus1	negative_new/kodak_tmax_3200_-.png	Kodak	Tmax 3200 -	0.000	0.557	0.008	0.000
+negative-400-2	negative_new/kodak_tri-x_400.png	Kodak	Tri-X 400	0.000	0.522	0.039	0.000
+negative-punchy-faded-400-plus2	negative_new/kodak_tri-x_400_++.png	Kodak	Tri-X 400 ++	0.000	0.620	0.145	0.000
+negative-punchy-faded-400-plus1	negative_new/kodak_tri-x_400_+.png	Kodak	Tri-X 400 +	0.000	0.655	0.063	0.000
+negative-400-minus1-2	negative_new/kodak_tri-x_400_-.png	Kodak	Tri-X 400 -	0.000	0.565	0.035	0.000
+negative-punchy-faded-3200-2	negative_old/fuji_ilford_delta_3200.png	Ilford	Delta 3200	0.000	0.616	0.075	0.000
+negative-faded-3200-plus2-2	negative_old/fuji_ilford_delta_3200_++.png	Ilford	Delta 3200 ++	0.000	0.541	0.157	0.000
+negative-punchy-faded-3200-plus1	negative_old/fuji_ilford_delta_3200_+.png	Ilford	Delta 3200 +	0.000	0.624	0.110	0.000
+negative-punchy-faded-3200-minus1	negative_old/fuji_ilford_delta_3200_-.png	Ilford	Delta 3200 -	0.000	0.588	0.063	0.000
+negative-punchy-1600	negative_old/fuji_neopan_1600.png	Fujifilm	Neopan 1600	0.000	0.624	0.024	0.000
+negative-punchy-faded-1600-plus2	negative_old/fuji_neopan_1600_++.png	Fujifilm	Neopan 1600 ++	0.000	0.647	0.153	0.000
+negative-punchy-faded-1600-plus1	negative_old/fuji_neopan_1600_+.png	Fujifilm	Neopan 1600 +	0.000	0.671	0.094	0.000
+negative-punchy-1600-minus1	negative_old/fuji_neopan_1600_-.png	Fujifilm	Neopan 1600 -	0.000	0.651	0.047	0.000
+negative-100-2	negative_old/fuji_superia_100.png	Fujifilm	Superia 100	0.000	0.560	0.021	1.003
+negative-faded-100-plus2	negative_old/fuji_superia_100_++.png	Fujifilm	Superia 100 ++	-0.004	0.576	0.085	1.114
+negative-100-plus1	negative_old/fuji_superia_100_+.png	Fujifilm	Superia 100 +	0.020	0.574	0.042	1.078
+negative-100-minus1	negative_old/fuji_superia_100_-.png	Fujifilm	Superia 100 -	-0.004	0.534	0.004	0.971
+negative-faded-1600	negative_old/fuji_superia_1600.png	Fujifilm	Superia 1600	0.027	0.554	0.087	0.949
+negative-faded-muted-1600-plus2	negative_old/fuji_superia_1600_++.png	Fujifilm	Superia 1600 ++	0.016	0.483	0.198	0.786
+negative-warm-faded-1600-plus1	negative_old/fuji_superia_1600_+.png	Fujifilm	Superia 1600 +	0.043	0.511	0.137	0.873
+negative-1600-minus1	negative_old/fuji_superia_1600_-.png	Fujifilm	Superia 1600 -	0.012	0.549	0.036	0.913
+negative-punchy-400	negative_old/fuji_superia_400.png	Fujifilm	Superia 400	0.012	0.590	0.031	0.989
+negative-punchy-400-plus2	negative_old/fuji_superia_400_++.png	Fujifilm	Superia 400 ++	0.024	0.589	0.058	1.044
+negative-400-plus1-2	negative_old/fuji_superia_400_+.png	Fujifilm	Superia 400 +	-0.004	0.578	0.053	0.987
+negative-400-minus1-3	negative_old/fuji_superia_400_-.png	Fujifilm	Superia 400 -	0.012	0.566	0.015	0.940
+negative-punchy-800	negative_old/fuji_superia_800.png	Fujifilm	Superia 800	0.016	0.590	0.057	1.002
+negative-faded-800-plus2	negative_old/fuji_superia_800_++.png	Fujifilm	Superia 800 ++	0.020	0.505	0.164	0.917
+negative-warm-faded-800-plus1-2	negative_old/fuji_superia_800_+.png	Fujifilm	Superia 800 +	0.031	0.568	0.084	1.057
+negative-punchy-800-minus1	negative_old/fuji_superia_800_-.png	Fujifilm	Superia 800 -	0.012	0.587	0.010	1.077
+negative-160-4	negative_old/kodak_portra_160_nc.png	Kodak	Portra 160 NC	-0.008	0.488	0.016	0.969
+negative-faded-160-plus2-2	negative_old/kodak_portra_160_nc_++.png	Kodak	Portra 160 NC ++	0.000	0.512	0.063	0.876
+negative-warm-faded-160-plus1	negative_old/kodak_portra_160_nc_+.png	Kodak	Portra 160 NC +	0.031	0.553	0.073	0.868
+negative-160-minus1	negative_old/kodak_portra_160_nc_-.png	Kodak	Portra 160 NC -	-0.004	0.529	0.001	0.873
+negative-160-5	negative_old/kodak_portra_160_vc.png	Kodak	Portra 160 VC	0.004	0.487	0.000	1.002
+negative-faded-160-plus2-3	negative_old/kodak_portra_160_vc_++.png	Kodak	Portra 160 VC ++	0.020	0.534	0.098	0.910
+negative-warm-160-plus1-2	negative_old/kodak_portra_160_vc_+.png	Kodak	Portra 160 VC +	0.047	0.541	0.060	0.874
+negative-160-minus1-2	negative_old/kodak_portra_160_vc_-.png	Kodak	Portra 160 VC -	0.004	0.534	0.015	0.881
+negative-400-3	negative_old/kodak_portra_400_nc.png	Kodak	Portra 400 NC	0.012	0.528	0.045	0.848
+negative-punchy-faded-400-plus2-2	negative_old/kodak_portra_400_nc_++.png	Kodak	Portra 400 NC ++	0.027	0.590	0.121	0.985
+negative-faded-400-plus1	negative_old/kodak_portra_400_nc_+.png	Kodak	Portra 400 NC +	0.027	0.548	0.075	0.869
+negative-400-minus1-4	negative_old/kodak_portra_400_nc_-.png	Kodak	Portra 400 NC -	0.020	0.534	0.019	0.845
+negative-warm-400-2	negative_old/kodak_portra_400_uc.png	Kodak	Portra 400 UC	0.043	0.546	0.050	1.147
+negative-warm-faded-rich-400-plus2	negative_old/kodak_portra_400_uc_++.png	Kodak	Portra 400 UC ++	0.039	0.550	0.103	1.150
+negative-faded-400-plus1-2	negative_old/kodak_portra_400_uc_+.png	Kodak	Portra 400 UC +	0.027	0.516	0.078	1.065
+negative-warm-400-minus1-2	negative_old/kodak_portra_400_uc_-.png	Kodak	Portra 400 UC -	0.039	0.530	0.014	1.060
+negative-400-4	negative_old/kodak_portra_400_vc.png	Kodak	Portra 400 VC	0.020	0.528	0.036	0.931
+negative-warm-faded-400-plus2-2	negative_old/kodak_portra_400_vc_++.png	Kodak	Portra 400 VC ++	0.031	0.519	0.098	0.930
+negative-faded-400-plus1-3	negative_old/kodak_portra_400_vc_+.png	Kodak	Portra 400 VC +	0.016	0.498	0.090	0.892
+negative-400-minus1-5	negative_old/kodak_portra_400_vc_-.png	Kodak	Portra 400 VC -	0.016	0.510	0.015	0.925
+print-cool-punchy-rich	print/fuji3510_constlclip.png	Fujifilm	3510 (constant L, clip)	-0.031	0.814	0.005	1.554
+print-punchy-rich	print/fuji3510_constlmap.png	Fujifilm	3510 (constant L, map)	-0.008	0.808	0.005	1.294
+print-punchy-rich-2	print/fuji3510_cuspclip.png	Fujifilm	3510 (cusp clip)	-0.020	0.814	0.001	1.632
+print-punchy-rich-3	print/fuji3513_constlclip.png	Fujifilm	3513 (constant L, clip)	-0.027	0.827	0.004	1.588
+print-punchy-rich-4	print/fuji3513_constlmap.png	Fujifilm	3513 (constant L, map)	-0.016	0.823	0.008	1.322
+print-punchy-rich-5	print/fuji3513_cuspclip.png	Fujifilm	3513 (cusp clip)	-0.016	0.834	0.001	1.649
+print-punchy-rich-6	print/kodak2383_constlclip.png	Kodak	2383 (constant L, clip)	-0.008	0.833	0.000	1.631
+print-punchy-rich-7	print/kodak2383_constlmap.png	Kodak	2383 (constant L, map)	0.008	0.832	0.006	1.281
+print-punchy-rich-8	print/kodak2383_cuspclip.png	Kodak	2383 (cusp clip)	-0.004	0.846	0.009	1.719
+print-cool-punchy-rich-2	print/kodak2393_constlclip.png	Kodak	2393 (constant L, clip)	-0.035	0.846	0.014	1.583
+print-punchy-rich-9	print/kodak2393_constlmap.png	Kodak	2393 (constant L, map)	-0.004	0.839	0.014	1.232
+print-punchy-rich-10	print/kodak2393_cuspclip.png	Kodak	2393 (cusp clip)	-0.024	0.843	0.008	1.683
+anno-1870-color	picturefx/analogfx_anno_1870_color.png			0.125	0.738	0.008	0.353
+sepia-color	picturefx/analogfx_sepia_color.png			0.455	0.592	0.005	1.925
+bright-spring-breeze	picturefx/goldfx_bright_spring_breeze.png			-0.008	0.612	0.011	1.234
+bright-summer-heat	picturefx/goldfx_bright_summer_heat.png			0.259	0.646	0.004	1.011
+hot-summer-heat	picturefx/goldfx_hot_summer_heat.png			0.224	0.654	0.003	1.199
+spring-breeze	picturefx/goldfx_spring_breeze.png			-0.008	0.562	0.007	1.386
+summer-heat	picturefx/goldfx_summer_heat.png			0.216	0.623	0.025	1.033
+infrared	picturefx/zilverfx_infrared.png			0.000	0.816	0.059	0.005
+vintage-b-w	picturefx/zilverfx_vintage_b_w.png			0.071	0.725	0.012	0.165
+sixties	various/60's.png			-0.047	0.581	0.205	0.997
+sixties-faded	various/60's_faded.png			0.145	0.350	0.188	0.570
+sixties-faded-alt	various/60's_faded_alt.png			0.243	0.452	0.164	0.618
+alien-green	various/alien_green.png			0.012	0.486	0.018	0.863
+black-and-white	various/black_and_white.png			0.000	0.478	0.031	0.000
+bleach-bypass	various/bleach_bypass.png			-0.012	0.956	0.008	0.889
+blue-mono	various/blue_mono.png			-0.435	0.397	0.038	1.074
+color-rich	various/color_rich.png			-0.047	0.510	0.020	1.126
+expired-fade	various/expired_fade.png			0.286	0.392	0.134	0.817
+expired-instant	various/expired_polaroid.png			0.325	0.239	0.276	0.824
+extreme	various/extreme.png			0.337	0.622	0.011	1.420
+fade	various/fade.png			-0.090	0.422	0.297	0.639
+faded	various/faded.png			-0.004	0.587	0.013	0.500
+faded-alt	various/faded_alt.png			0.067	0.639	0.043	0.239
+faded-analog	various/faded_analog.png			-0.082	0.434	0.100	0.902
+faded-extreme	various/faded_extreme.png			0.110	0.667	0.016	0.137
+faded-vivid	various/faded_vivid.png			-0.137	0.441	0.060	0.923
+faux-infrared	various/faux_infrared.png			0.000	0.482	0.000	0.275
+golden	various/golden.png			0.180	0.794	0.032	1.276
+golden-bright	various/golden_bright.png			0.204	0.550	0.113	1.314
+golden-fade	various/golden_fade.png			0.239	0.467	0.193	0.685
+golden-mono	various/golden_mono.png			0.455	0.644	0.000	1.206
+golden-vibrant	various/golden_vibrant.png			0.043	0.614	0.012	1.304
+green-mono	various/green_mono.png			-0.267	0.625	0.011	0.565
+hong-kong	various/hong_kong.png			0.133	0.680	0.001	1.472
+light-blown	various/light_blown.png			0.149	0.667	0.041	0.835
+toy-camera	various/lomo.png			0.071	0.699	0.008	1.312
+mono-tinted	various/mono_tinted.png			0.082	0.663	0.116	0.263
+mute-shift	various/mute_shift.png			-0.024	0.484	0.018	0.724
+muted-fade	various/muted_fade.png			0.012	0.437	0.141	0.443
+natural-vivid	various/natural_vivid.png			-0.051	0.460	0.104	0.941
+nostalgic	various/nostalgic.png			0.035	0.618	0.038	1.260
+orange-tone	various/orange_tone.png			0.871	0.566	0.017	2.038
+pink-fade	various/pink_fade.png			0.031	0.494	0.153	0.997
+purple	various/purple.png			0.145	0.435	0.065	0.876
+retro	various/retro.png			0.314	0.239	0.279	0.814
+rotate-muted	various/rotate_muted.png			0.000	0.501	0.005	0.302
+rotate-vibrant	various/rotate_vibrant.png			-0.063	0.525	0.040	0.943
+smooth-cromeish	various/smooth_cromeish.png			-0.020	0.491	0.049	1.136
+smooth-fade	various/smooth_fade.png			0.008	0.386	0.222	1.003
+soft-fade	various/soft_fade.png			-0.149	0.544	0.000	1.118
+solarized-color	various/solarized_color.png			-0.106	0.330	0.000	1.092
+solarized-color2	various/solarized_color2.png			0.278	0.453	0.005	0.817
+summer	various/summer.png			0.110	0.437	0.073	0.838
+summer-alt	various/summer_alt.png			0.075	0.460	0.054	0.935
+sunny	various/sunny.png			0.027	0.466	0.031	0.959
+sunny-alt	various/sunny_alt.png			0.059	0.438	0.049	0.814
+sunny-rich	various/sunny_rich.png			0.176	0.533	0.000	1.082
+sunny-warm	various/sunny_warm.png			0.243	0.433	0.018	0.943
+super-warm	various/super_warm.png			0.361	0.584	0.003	1.209
+super-warm-rich	various/super_warm_rich.png			0.529	0.477	0.044	1.286
+dark-vignette-tone	various/sutro_fx.png			0.224	0.548	0.032	0.676
+vibrant	various/vibrant.png			0.220	0.783	0.003	1.613
+vibrant-alien	various/vibrant_alien.png			-0.031	0.631	0.001	1.426
+vibrant-contrast	various/vibrant_contrast.png			-0.078	0.726	0.002	1.412
+vibrant-cromeish	various/vibrant_cromeish.png			-0.020	0.635	0.020	1.474
+vintage	various/vintage.png			-0.067	0.676	0.047	1.332
+vintage-alt	various/vintage_alt.png			0.063	0.475	0.035	0.912
+vintage-brighter	various/vintage_brighter.png			-0.141	0.632	0.023	1.201
+warm	various/warm.png			0.149	0.549	0.006	0.618
+warm-highlight	various/warm_highlight.png			0.263	0.640	0.037	1.395
+warm-yellow	various/warm_yellow.png			0.314	0.636	0.025	1.309
