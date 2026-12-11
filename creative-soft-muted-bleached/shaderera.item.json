@@ -1,0 +1,36 @@
+{
+  "name": "creative-soft-muted-bleached",
+  "type": "look",
+  "title": "Creative soft muted bleached",
+  "description": "A soft, muted creative colour negative, printed look that resembles Lomography LomoChrome Metropolis. From Fotufilm's LomoChrome Metropolis profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "creative",
+    "soft",
+    "muted",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/lomochromemetropolis.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), printed on Kodak Vision 2383, not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/creative-soft-muted-bleached.json",
+    "looks/creative-soft-muted-bleached.cube"
+  ],
+  "resembles": {
+    "maker": "Lomography",
+    "stock": "LomoChrome Metropolis"
+  }
+}

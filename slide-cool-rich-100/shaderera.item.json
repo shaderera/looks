@@ -1,0 +1,36 @@
+{
+  "name": "slide-cool-rich-100",
+  "type": "look",
+  "title": "Slide cool rich 100",
+  "description": "A cool, rich colour slide film look that resembles Fujifilm Astia 100F. From Fotufilm's Astia 100F profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "slide",
+    "cool",
+    "rich",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/astia100f.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/slide-cool-rich-100.json",
+    "looks/slide-cool-rich-100.cube"
+  ],
+  "resembles": {
+    "maker": "Fujifilm",
+    "stock": "Astia 100F"
+  }
+}

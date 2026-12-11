@@ -1,0 +1,35 @@
+{
+  "name": "negative-muted-100",
+  "type": "look",
+  "title": "Negative muted 100",
+  "description": "A muted colour negative film, printed look that resembles Lomography Color Negative 100. From Fotufilm's Color Negative 100 profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "negative",
+    "muted",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/lomocolor100.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), printed on Kodak Vision 2383, not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/negative-muted-100.json",
+    "looks/negative-muted-100.cube"
+  ],
+  "resembles": {
+    "maker": "Lomography",
+    "stock": "Color Negative 100"
+  }
+}
