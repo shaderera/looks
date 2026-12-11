@@ -1,0 +1,35 @@
+{
+  "name": "cine-soft-200-2",
+  "type": "look",
+  "title": "Cine soft 200 2",
+  "description": "A soft motion picture negative, printed look that resembles Kodak VERITA 200D. From Fotufilm's VERITA 200D profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "cine",
+    "soft",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/verita200d.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), printed on Kodak Vision 2383, not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/cine-soft-200-2.json",
+    "looks/cine-soft-200-2.cube"
+  ],
+  "resembles": {
+    "maker": "Kodak",
+    "stock": "VERITA 200D"
+  }
+}

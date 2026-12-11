@@ -1,0 +1,35 @@
+{
+  "name": "instant-faded-100-mini",
+  "type": "look",
+  "title": "Instant faded 100 mini",
+  "description": "A faded instant film look that resembles Fujifilm Instax Mini. From Fotufilm's instax mini profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "instant",
+    "faded",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/instaxmini.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/instant-faded-100-mini.json",
+    "looks/instant-faded-100-mini.cube"
+  ],
+  "resembles": {
+    "maker": "Fujifilm",
+    "stock": "Instax Mini"
+  }
+}

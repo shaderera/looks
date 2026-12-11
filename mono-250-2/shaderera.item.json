@@ -1,0 +1,34 @@
+{
+  "name": "mono-250-2",
+  "type": "look",
+  "title": "Mono 250 2",
+  "description": "A black-and-white film, printed look that resembles Kodak Double-X 5222. From Fotufilm's Double-X 5222 profile, rendered with Spectral Film LUT, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "mono",
+    "fotufilm",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "CC-BY-SA-4.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/DhaliwalX/fotufilm-engine/blob/6e22890c55c9b84d9f0a1f259cda6f0c391e80e5/Sources/FotufilmCore/Stocks/doublex5222.json",
+    "terms": "CC BY-SA 4.0. Film profile by Fotufilm (https://fotufilm.com), Copyright 2026 MUAStudio Inc. Changed: rendered with Spectral Film LUT (Jan Lohse, MIT, ab50bea), printed on Kodak 2302, not with the Fotufilm engine; tools/fotu-gen.py. Not made or endorsed by Fotufilm or any film maker."
+  },
+  "files": [
+    "looks/mono-250-2.json",
+    "looks/mono-250-2.cube"
+  ],
+  "resembles": {
+    "maker": "Kodak",
+    "stock": "Double-X 5222"
+  }
+}
