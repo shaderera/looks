@@ -35,5 +35,7 @@ A source becomes a look only when its licence is known and allows redistribution
 licence forbids redistribution or resale, and camera makers' own LUTs, are not here: bring them
 into your project yourself and apply them with the `color-lut` plugin.
 
-Film stock names appear only as "inspired by" in a look's tags and description. Looks are
+A look that resembles a film stock says so in its label, `"resembles": { "maker": "Kodak", "stock":
+"Portra 400" }`, and its badge and card show it in words with LOOK beside it ("PORTRA 400 LOOK"),
+never the maker's logo, box art or lettering. The look is still named by its result. Looks are
 unofficial; no film maker made or endorses them.
