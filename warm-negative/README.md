@@ -2,10 +2,10 @@ A warm colour-negative print: soft highlight roll-off, slightly lifted warm blac
 
 ```ts
 import warmNegative from '../looks/warm-negative.json'
-import { createChain, type Look } from './post/chain.ts'
+import { createChain, readLook } from './post/chain.ts'
 
-// JSON imports widen 'agx' to string and [1, 0.55, 0.3] to number[]: go through unknown
-const look = warmNegative as unknown as Look
+// readLook checks the JSON and types it (a JSON import widens [1, 0.55, 0.3] to number[])
+const look = readLook(warmNegative)
 
 // in open, which may be async (Open returns a Source or a Promise of one)
 const { width, height } = host.manifest

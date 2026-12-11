@@ -25,7 +25,7 @@
     "terms": "MIT, made by the Shaderera team"
   },
   "requires": {
-    "items": { "post-chain": "^0.1.0" }
+    "items": { "post-chain": "^0.1.1" }
   },
   "files": ["looks/warm-negative.json", "looks/warm-negative.cube"]
 }
