@@ -1,0 +1,54 @@
+name	style	maker	stock	lut	warmth	contrast	black	saturation
+mono-faded-100	Black and White_AGFA APX 100	Agfa	APX 100	pack	0.000	0.525	0.067	0.000
+mono-25	Black and White_AGFA APX 25	Agfa	APX 25	pack	0.000	0.553	0.035	0.000
+mono-punchy-1600-2	Black and White_Fuji Neopan 1600	Fujifilm	Neopan 1600	pack	0.000	0.678	0.016	0.000
+mono-100-6	Black and White_Fuji Neopan Acros 100	Fujifilm	Neopan Acros 100	pack	0.000	0.569	0.016	0.000
+mono-100-7	Black and White_Ilford Delta 100	Ilford	Delta 100	pack	0.000	0.569	0.000	0.000
+mono-punchy-3200-2	Black and White_Ilford Delta 3200	Ilford	Delta 3200	pack	0.000	0.600	0.047	0.000
+mono-punchy-400-3	Black and White_Ilford Delta 400	Ilford	Delta 400	pack	0.000	0.588	0.000	0.000
+mono-125-2	Black and White_Ilford FP4 125	Ilford	FP4 125	pack	0.000	0.545	0.039	0.000
+mono-punchy-400-4	Black and White_Ilford HP5 Plus 400	Ilford	HP5 Plus 400	pack	0.000	0.651	0.000	0.000
+mono-2	Black and White_Ilford XP2	Ilford	XP2	pack	0.000	0.549	0.000	0.000
+mono-punchy-3200-3	Black and White_Kodak T-Max 3200	Kodak	T-Max 3200	pack	0.000	0.655	0.020	0.000
+mono-punchy-400-5	Black and White_Kodak Tri-X 400	Kodak	Tri-X 400	pack	0.000	0.655	0.024	0.000
+negative-punchy-rich-100-2	Color Negative_Agfa Vista 100	Agfa	Vista 100	pack	0.004	0.655	0.034	1.415
+negative-rich-200	Color Negative_Agfa Vista 200	Agfa	Vista 200	pack	0.004	0.569	0.033	1.271
+negative-punchy-rich-400	Color Negative_Agfa Vista 400	Agfa	Vista 400	pack	-0.008	0.642	0.034	1.400
+negative-50	Color Negative_CineStill 50D	CineStill	50D	darktable 5.6.2	0.008	0.528	0.001	0.828
+negative-soft-rich-800	Color Negative_CineStill 800T	CineStill	800T	darktable 5.6.2	0.000	0.415	0.003	1.172
+negative-rich-160	Color Negative_Fuji Pro 160C	Fujifilm	Pro 160C	pack	0.008	0.550	0.012	1.170
+negative-400-6	Color Negative_Fuji Pro 400H	Fujifilm	Pro 400H	pack	0.012	0.514	0.028	1.132
+negative-warm-rich-800	Color Negative_Fuji Pro 800Z	Fujifilm	Pro 800Z	pack	0.031	0.530	0.029	1.175
+negative-rich-100	Color Negative_Fuji Superia 100	Fujifilm	Superia 100	pack	-0.027	0.563	0.055	1.196
+negative-rich-1600	Color Negative_Fuji Superia 1600	Fujifilm	Superia 1600	pack	-0.004	0.553	0.051	1.175
+negative-punchy-rich-200-2	Color Negative_Fuji Superia 200	Fujifilm	Superia 200	pack	0.000	0.604	0.004	1.216
+negative-punchy-rich-400-2	Color Negative_Fuji Superia 400	Fujifilm	Superia 400	pack	0.012	0.597	0.033	1.175
+negative-faded-800	Color Negative_Fuji Superia 800	Fujifilm	Superia 800	pack	-0.024	0.553	0.063	1.033
+negative-faded-1600-2	Color Negative_Fuji Superia HG 1600	Fujifilm	Superia HG 1600	pack	-0.004	0.517	0.062	0.904
+negative-punchy-rich-200-3	Color Negative_Kodak ColorPlus 200	Kodak	ColorPlus 200	pack	0.004	0.668	0.003	1.386
+negative-punchy-rich-100-3	Color Negative_Kodak Ektar 100	Kodak	Ektar 100	pack	0.000	0.647	0.000	1.363
+negative-punchy-rich-200-4	Color Negative_Kodak Gold 200	Kodak	Gold 200	pack	0.004	0.671	0.032	1.296
+negative-160-natural	Color Negative_Kodak Portra 160 NC	Kodak	Portra 160 NC	pack	-0.004	0.494	0.000	1.147
+negative-rich-160-vivid	Color Negative_Kodak Portra 160 VC	Kodak	Portra 160 VC	pack	-0.004	0.553	0.020	1.261
+negative-rich-160-2	Color Negative_Kodak Portra 160	Kodak	Portra 160	pack	-0.016	0.553	0.003	1.212
+negative-rich-400-natural	Color Negative_Kodak Portra 400 NC	Kodak	Portra 400 NC	pack	-0.012	0.553	0.026	1.162
+negative-rich-400-ultra	Color Negative_Kodak Portra 400 UC	Kodak	Portra 400 UC	pack	0.004	0.557	0.041	1.234
+negative-rich-400-vivid	Color Negative_Kodak Portra 400 VC	Kodak	Portra 400 VC	pack	-0.004	0.553	0.020	1.289
+negative-rich-400-2	Color Negative_Kodak Portra 400	Kodak	Portra 400	pack	0.008	0.572	0.007	1.222
+negative-punchy-rich-800	Color Negative_Kodak Portra 800	Kodak	Portra 800	pack	0.000	0.596	0.016	1.275
+negative-punchy-rich-400-3	Color Negative_Kodak Ultra Max 400	Kodak	Ultra Max 400	pack	-0.008	0.657	0.027	1.337
+slide-100-8	Color Slide_Fuji Astia 100F	Fujifilm	Astia 100F	pack	-0.004	0.487	0.018	0.989
+slide-punchy-rich-50	Color Slide_Fuji Fortia SP 50	Fujifilm	Fortia SP 50	pack	0.000	0.631	0.020	1.397
+slide-100-9	Color Slide_Fuji Provia 100F	Fujifilm	Provia 100F	pack	0.004	0.569	0.000	1.123
+slide-400-3	Color Slide_Fuji Provia 400F	Fujifilm	Provia 400F	pack	-0.004	0.514	0.000	0.974
+slide-400-4	Color Slide_Fuji Provia 400X	Fujifilm	Provia 400X	pack	0.000	0.513	0.026	1.072
+slide-punchy-100-2	Color Slide_Fuji Sensia 100	Fujifilm	Sensia 100	pack	0.000	0.584	0.051	1.064
+slide-rich-100-3	Color Slide_Fuji Velvia 100	Fujifilm	Velvia 100	pack	-0.004	0.565	0.017	1.257
+slide-rich-50-2	Color Slide_Fuji Velvia 50	Fujifilm	Velvia 50	pack	0.012	0.556	0.001	1.315
+slide-punchy-rich-100-2	Color Slide_Kodak Ektachrome 100 G	Kodak	Ektachrome 100 G	pack	-0.012	0.619	0.015	1.216
+slide-100-10	Color Slide_Kodak Ektachrome 100 GX	Kodak	Ektachrome 100 GX	pack	0.004	0.529	0.017	0.920
+slide-100-11	Color Slide_Kodak Ektachrome 100 VS	Kodak	Ektachrome 100 VS	pack	0.004	0.557	0.001	1.145
+slide-400-5	Color Slide_Kodak Elite Chrome 400	Kodak	Elite Chrome 400	pack	-0.008	0.557	0.000	0.928
+slide-200-3	Color Slide_Kodak Kodakchrome 200	Kodak	Kodachrome 200	pack	0.000	0.549	0.000	1.010
+slide-punchy-25	Color Slide_Kodak Kodakchrome 25	Kodak	Kodachrome 25	pack	-0.016	0.606	0.012	1.134
+slide-64-2	Color Slide_Kodak Kodakchrome 64	Kodak	Kodachrome 64	pack	0.000	0.546	0.000	1.005
