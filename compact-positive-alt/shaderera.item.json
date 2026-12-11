@@ -1,0 +1,33 @@
+{
+  "name": "compact-positive-alt",
+  "type": "look",
+  "title": "Compact positive alt",
+  "description": "A positive film look, the earlier camera's version, resembling Ricoh GR II Positive Film. A 33³ LUT from Imprint, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "camera",
+    "colour",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/luqie0106/Imprint/blob/9eb4a12b03b23e00737062104b0430480f720a95/assets/ricoh/Ricoh_GR2_PS_Filter/LUT/GR2_Positive_Film.cube",
+    "terms": "Apache License 2.0, copy beside the LUT. LUT by luqie0106 (Imprint), unchanged: their own imitation, not made or endorsed by Ricoh."
+  },
+  "files": [
+    "looks/compact-positive-alt.json",
+    "looks/compact-positive-alt.cube",
+    "looks/LICENSE-Apache-2.0.txt"
+  ],
+  "resembles": {
+    "maker": "Ricoh",
+    "stock": "GR II Positive Film"
+  }
+}

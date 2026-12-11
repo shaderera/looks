@@ -1,0 +1,33 @@
+{
+  "name": "compact-mono-hard",
+  "type": "look",
+  "title": "Compact mono hard",
+  "description": "A hard black-and-white look, resembling Ricoh GR II Hi B&W. A 33³ LUT from Imprint, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "camera",
+    "mono",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/luqie0106/Imprint/blob/9eb4a12b03b23e00737062104b0430480f720a95/assets/ricoh/Ricoh_GR2_PS_Filter/LUT/GR2_Hi_BW.cube",
+    "terms": "Apache License 2.0, copy beside the LUT. LUT by luqie0106 (Imprint), unchanged: their own imitation, not made or endorsed by Ricoh."
+  },
+  "files": [
+    "looks/compact-mono-hard.json",
+    "looks/compact-mono-hard.cube",
+    "looks/LICENSE-Apache-2.0.txt"
+  ],
+  "resembles": {
+    "maker": "Ricoh",
+    "stock": "GR II Hi B&W"
+  }
+}
