@@ -1,0 +1,46 @@
+name	stock	print	warmth	contrast	black	saturation
+mono-250	Kodak 5222	Kodak 2302	0.000	0.458	0.037	0.000
+mono-400-5	Kodak Tri-X 400	Kodak 2302	0.000	0.418	0.056	0.000
+negative-100-3	Agfa Vista 100	Kodak Vision 2383	0.004	0.696	0.004	0.881
+negative-200-3	Fuji C200	Kodak Vision 2383	0.005	0.686	0.004	0.822
+cine-rich-500	Fuji Eterna 500	Kodak Vision 2383	0.004	0.610	0.015	0.699
+cine-rich-500-2	Fuji Eterna 500 Vivid	Kodak Vision 2383	0.003	0.646	0.012	0.745
+negative-punchy-1600-2	Fuji Natura 1600	Kodak Vision 2383	0.005	0.732	0.014	0.880
+negative-160-6	Fuji Pro 160C	Kodak Vision 2383	0.006	0.685	0.006	0.848
+negative-soft-muted-160	Fuji Pro 160S	Kodak Vision 2383	0.006	0.621	0.009	0.737
+negative-soft-400	Fuji Pro 400H	Kodak Vision 2383	0.007	0.645	0.033	0.800
+negative-100-4	Fuji Superia Reala	Kodak Vision 2383	0.006	0.704	0.004	0.844
+negative-400-5	Fuji Superia X-Tra 400	Kodak Vision 2383	0.005	0.698	0.005	0.834
+cine-soft-50	Kodak Vision3 50D 5203	Kodak Vision 2383	0.003	0.581	0.007	0.580
+cine-rich-200	Kodak Verita 200D 5206	Kodak Vision 2383	0.003	0.603	0.019	0.673
+cine-soft-250	Kodak Vision3 250D 5207	Kodak Vision 2383	0.003	0.588	0.007	0.588
+cine-soft-200	Kodak Vision3 200T 5213	Kodak Vision 2383	0.003	0.591	0.007	0.592
+cine-soft-500	Kodak Vision3 500T 5219	Kodak Vision 2383	0.003	0.598	0.008	0.577
+cine-muted-16	Kodak 5247	Kodak Vision 2383	0.005	0.654	0.005	0.496
+cine-100	Kodak 5247 II	Kodak Vision 2383	0.002	0.643	0.004	0.592
+cine-rich-125-alt	Kodak 5247 II Alt	Kodak Vision 2383	0.004	0.633	0.007	0.744
+cine-punchy-muted-25	Kodak 5248	Kodak Vision 2383	0.008	0.699	0.007	0.488
+cine-100-2	Kodak EXR 100T 5248	Kodak Vision 2383	0.004	0.629	0.005	0.554
+cine-punchy-muted-50	Kodak 5250	Kodak Vision 2383	0.005	0.675	0.006	0.499
+cine-soft-muted-320	Kodak Vision 320T 5277	Kodak Vision 2383	0.003	0.574	0.008	0.505
+cine-250	Kodak EXR 200T 5293	Kodak Vision 2383	0.002	0.646	0.004	0.610
+negative-punchy-muted-125	Kodak Aerocolor IV 2460	Kodak Vision 2383	0.006	0.745	0.003	0.734
+negative-soft-muted-125-low	Kodak Aerocolor IV 2460 Low	Kodak Vision 2383	0.003	0.584	0.008	0.586
+negative-punchy-125-high	Kodak Aerocolor IV 2460 High	Kodak Vision 2383	0.004	0.822	0.003	0.839
+negative-100-5	Kodak Ektar 100	Kodak Vision 2383	0.005	0.656	0.009	0.758
+negative-soft-muted-200	Kodak Gold 200	Kodak Vision 2383	0.003	0.632	0.011	0.718
+negative-soft-muted-160-2	Kodak Portra 160	Kodak Vision 2383	0.004	0.622	0.012	0.723
+negative-soft-muted-400	Kodak Portra 400	Kodak Vision 2383	0.004	0.628	0.010	0.722
+negative-soft-muted-800	Kodak Portra 800	Kodak Vision 2383	0.004	0.606	0.014	0.703
+negative-rich-800-push1	Kodak Portra 800 @1600	Kodak Vision 2383	0.002	0.704	0.005	0.930
+negative-punchy-800-push2	Kodak Portra 800 @3200	Kodak Vision 2383	0.005	0.730	0.004	0.875
+negative-soft-muted-400-2	Kodak Ultramax 400	Kodak Vision 2383	0.004	0.607	0.010	0.707
+negative-160-7	Kodak Vericolor III	Kodak Vision 2383	0.004	0.680	0.012	0.840
+instant-faded-128	Fuji FP-100C		0.028	0.722	0.081	0.764
+instant-faded-1000	Fuji Instax color		0.013	0.761	0.079	0.697
+slide-cool-100	Fuji Provia 100F		-0.033	0.637	0.010	0.689
+slide-cool-50	Fuji Velvia 50		-0.063	0.641	0.006	0.749
+slide-cool-64	Kodachrome 64		-0.052	0.627	0.020	0.700
+infrared-40	Kodak Aerochrome III Infrared Film 1443		-0.516	0.823	0.007	1.139
+slide-cool-100-2	Kodak Ektachrome 100D		-0.081	0.649	0.008	0.767
+slide-cool-100-alt	Kodak Ektachrome 100D alt.		-0.155	0.626	0.010	0.734

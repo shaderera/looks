@@ -1,0 +1,34 @@
+{
+  "name": "cine-rich-200",
+  "type": "look",
+  "title": "Cine rich 200",
+  "description": "A rich motion picture negative, printed look that resembles Kodak Verita 200D 5206. Simulated from the stock's published datasheet curves with Spectral Film LUT, printed on Kodak Vision 2383, applied with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "cine",
+    "rich",
+    "spectral",
+    "cube",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "MIT",
+  "requires": {
+    "items": {
+      "post-chain": "^0.1.1"
+    }
+  },
+  "source": {
+    "origin": "https://github.com/JanLohse/spectral_film_lut/tree/ab50bea7e67bece2156e3f3659af159991b05530",
+    "terms": "MIT. Generated with Spectral Film LUT by Jan Lohse (MIT) from its digitised datasheet data for Kodak Verita 200D 5206, printed on Kodak Vision 2383; tools/spectral-gen.py. Not made or endorsed by any film maker."
+  },
+  "files": [
+    "looks/cine-rich-200.json",
+    "looks/cine-rich-200.cube"
+  ],
+  "resembles": {
+    "maker": "Kodak",
+    "stock": "Verita 200D 5206"
+  }
+}
