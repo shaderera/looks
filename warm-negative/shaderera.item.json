@@ -1,0 +1,31 @@
+{
+  "name": "warm-negative",
+  "type": "look",
+  "title": "Warm negative",
+  "description": "A warm colour-negative print: soft highlight roll-off, slightly lifted warm blacks, gentle saturation, subtle halation around lights and fine grain; applied in one call with post-chain",
+  "category": "Color",
+  "tags": [
+    "film",
+    "film look",
+    "warm",
+    "negative",
+    "colour negative",
+    "print",
+    "inspired by colour negative film",
+    "soft highlights",
+    "lifted blacks",
+    "halation",
+    "grain",
+    "lut"
+  ],
+  "version": "0.1.0",
+  "licence": "MIT",
+  "source": {
+    "origin": "https://github.com/shaderera/looks",
+    "terms": "MIT, made by the Shaderera team"
+  },
+  "requires": {
+    "items": { "post-chain": "^0.1.1" }
+  },
+  "files": ["looks/warm-negative.json", "looks/warm-negative.cube"]
+}

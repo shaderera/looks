@@ -1,0 +1,15 @@
+{
+  "whiteBalance": 6700,
+  "exposure": 0,
+  "halation": {
+    "amount": 0.12,
+    "threshold": 1.2,
+    "knee": 0.5,
+    "radius": 18,
+    "spread": [1, 0.55, 0.3],
+    "tint": [1, 0.45, 0.2]
+  },
+  "tonemap": "agx",
+  "lut": { "path": "looks/warm-negative.cube", "strength": 1 },
+  "grain": { "amount": 0.025, "size": 1.3, "color": 0.15, "midtones": 0.7 }
+}
