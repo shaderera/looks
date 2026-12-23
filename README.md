@@ -10,11 +10,16 @@ look's files into your project, where they are yours to change. Adding a look ch
 until your film's code calls it. See
 [ADR 0026](https://github.com/shaderera/shaderera/blob/main/docs/adr/0026-looks.md).
 
-`warm-negative` is made by the Shaderera team (MIT). The other 347 are the HaldCLUTs of Pat David's
-film simulation collection ([NatronGitHub/clut](https://github.com/NatronGitHub/clut), CC BY-SA 4.0),
-one look each, unchanged, made by `tools/import-clut.mjs` (`node tools/import-clut.mjs <clut>
-<shaderera>`), which names each by what it is and how its LUT measures; `tools/clut-looks.tsv` lists
-them with the stock each resembles.
+`warm-negative` is made by the Shaderera team (MIT). The others come from five open sources, each
+look named by what it is and how its LUT measures:
+
+| Looks | Source | Licence |
+|---|---|---|
+| 341 | Pat David's film simulation HaldCLUTs, [NatronGitHub/clut](https://github.com/NatronGitHub/clut), unchanged | CC BY-SA 4.0 |
+| 53 | [t3mujinpack](https://github.com/t3mujinpack/t3mujinpack), by João Almeida | MIT |
+| 47 | [Fotufilm](https://github.com/DhaliwalX/fotufilm-engine)'s film profiles, rendered with Spectral Film LUT (`tools/fotu-gen.py`) | CC BY-SA 4.0 |
+| 45 | [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut), by Jan Lohse (`tools/spectral-gen.py`) | MIT |
+| 10 | [Imprint](https://github.com/luqie0106/Imprint)'s compact camera modes | Apache-2.0 |
 
 ## Layout
 
@@ -26,6 +31,16 @@ warm-negative/
   README.md             what it does, its input space, where it goes in render(t)
   ...                   its data files: settings, .cube or Hald LUTs
 ```
+
+## Adding or changing a look
+
+`node tools/check.mjs <shaderera checkout>` checks every look, as CI does: the engine's check of its
+label, that no two looks have the same LUT, that a black-and-white LUT is not called a colour film,
+and that a stock is written one way, without its maker's name. Once a version is on shaderera.com
+it never changes: raise `version` with any later change.
+
+Its preview is rendered in a shaderera checkout, from `packages/plugins/previews`:
+`node scripts/render.ts --look <the look's folder>`.
 
 ## Licences
 

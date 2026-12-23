@@ -1,4 +1,4 @@
-A black-and-white film, printed look that resembles Kodak 5222.
+A black-and-white film, printed look that resembles Kodak Double-X 5222.
 
 ```ts
 import look from '../looks/mono-250.json'
@@ -16,5 +16,5 @@ The LUT is a display LUT: sRGB in and out. Give the look a `tonemap` (`agx` or `
 `looks/mono-250.json` when your frame has light over white, or the LUT sees it clipped; lower
 `lut.strength` to show less of it. `post-chain`'s README has every setting.
 
-Made with [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut/tree/ab50bea7e67bece2156e3f3659af159991b05530) by Jan Lohse (MIT), which simulates Kodak 5222 from its
+Made with [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut/tree/ab50bea7e67bece2156e3f3659af159991b05530) by Jan Lohse (MIT), which simulates Kodak Double-X 5222 from its
 published datasheet curves, printed on Kodak 2302. It is a simulation: Kodak did not make or endorse it.

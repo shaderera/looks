@@ -2,7 +2,7 @@
   "name": "negative-800",
   "type": "look",
   "title": "Negative 800",
-  "description": "A colour negative film look that resembles Fujifilm Superia X-Tra 800. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A colour negative film look that resembles Fujifilm Superia X-TRA 800. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -27,6 +27,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "Superia X-Tra 800"
+    "stock": "Superia X-TRA 800"
   }
 }

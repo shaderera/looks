@@ -1,4 +1,4 @@
-A colour negative film look that resembles Fujifilm Superia X-Tra 800.
+A colour negative film look that resembles Fujifilm Superia X-TRA 800.
 
 ```ts
 import look from '../looks/negative-800.json'

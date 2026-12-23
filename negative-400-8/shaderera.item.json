@@ -2,7 +2,7 @@
   "name": "negative-400-8",
   "type": "look",
   "title": "Negative 400 8",
-  "description": "A colour negative film, printed look that resembles Fujifilm PRO 400H. From Fotufilm's PRO 400H profile, rendered with Spectral Film LUT, applied with post-chain",
+  "description": "A colour negative film, printed look that resembles Fujifilm Pro 400H. From Fotufilm's PRO 400H profile, rendered with Spectral Film LUT, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -29,6 +29,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "PRO 400H"
+    "stock": "Pro 400H"
   }
 }

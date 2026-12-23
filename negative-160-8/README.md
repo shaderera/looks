@@ -1,4 +1,4 @@
-A colour negative film, printed look that resembles Fujifilm PRO 160NS.
+A colour negative film, printed look that resembles Fujifilm Pro 160NS.
 
 ```ts
 import look from '../looks/negative-160-8.json'

@@ -2,7 +2,7 @@
   "name": "negative-warm-160",
   "type": "look",
   "title": "Negative warm 160",
-  "description": "A warm colour negative film look that resembles Fujifilm 160C. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A warm colour negative film look that resembles Fujifilm Pro 160C. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -28,6 +28,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "160C"
+    "stock": "Pro 160C"
   }
 }

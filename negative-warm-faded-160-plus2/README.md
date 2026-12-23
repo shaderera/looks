@@ -1,4 +1,4 @@
-A warm, faded colour negative film look that resembles Fujifilm 160C ++.
+A warm, faded colour negative film look that resembles Fujifilm Pro 160C ++.
 
 ```ts
 import look from '../looks/negative-warm-faded-160-plus2.json'

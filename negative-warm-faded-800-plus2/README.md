@@ -1,4 +1,4 @@
-A warm, faded colour negative film look that resembles Fujifilm 800Z ++.
+A warm, faded colour negative film look that resembles Fujifilm Pro 800Z ++.
 
 ```ts
 import look from '../looks/negative-warm-faded-800-plus2.json'

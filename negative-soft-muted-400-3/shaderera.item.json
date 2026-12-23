@@ -2,7 +2,7 @@
   "name": "negative-soft-muted-400-3",
   "type": "look",
   "title": "Negative soft muted 400 3",
-  "description": "A soft, muted colour negative film, printed look that resembles CineStill CineStill 400D. From Fotufilm's CineStill 400D profile, rendered with Spectral Film LUT, applied with post-chain",
+  "description": "A soft, muted colour negative film, printed look that resembles CineStill 400D. From Fotufilm's CineStill 400D profile, rendered with Spectral Film LUT, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -31,6 +31,6 @@
   ],
   "resembles": {
     "maker": "CineStill",
-    "stock": "CineStill 400D"
+    "stock": "400D"
   }
 }

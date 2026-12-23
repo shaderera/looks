@@ -1,0 +1,37 @@
+# Checks every look (tools/check.mjs) on every pull request and on main.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  # The engine whose check of a label the looks must pass: 0.6.0, the first with looks.
+  ENGINE_COMMIT: 2c1aee098197f6a8e80e0595463ab31bd0265f2d
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: shaderera/shaderera
+          ref: ${{ env.ENGINE_COMMIT }}
+          path: .engine
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: .engine/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: .engine/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile && pnpm build
+        working-directory: .engine
+      - run: node tools/check.mjs .engine

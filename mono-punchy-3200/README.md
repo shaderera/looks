@@ -1,4 +1,4 @@
-A punchy black-and-white film look that resembles Kodak T-Max 3200.
+A punchy black-and-white film look that resembles Kodak T-MAX 3200.
 
 ```ts
 import look from '../looks/mono-punchy-3200.json'

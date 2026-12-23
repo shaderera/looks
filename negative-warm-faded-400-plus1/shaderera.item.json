@@ -2,7 +2,7 @@
   "name": "negative-warm-faded-400-plus1",
   "type": "look",
   "title": "Negative warm faded 400 plus1",
-  "description": "A warm, faded colour negative film look that resembles Fujifilm 400H +. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A warm, faded colour negative film look that resembles Fujifilm Pro 400H +. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -29,6 +29,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "400H +"
+    "stock": "Pro 400H +"
   }
 }

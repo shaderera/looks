@@ -1,4 +1,4 @@
-A colour slide film look that resembles Kodak E-100 GX Ektachrome 100.
+A colour slide film look that resembles Kodak Ektachrome 100 GX.
 
 ```ts
 import look from '../looks/slide-100-6.json'

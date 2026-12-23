@@ -2,7 +2,7 @@
   "name": "cine-rich-500-2",
   "type": "look",
   "title": "Cine rich 500 2",
-  "description": "A rich motion picture negative, printed look that resembles Fujifilm Eterna 500 Vivid. Simulated from the stock's published datasheet curves with Spectral Film LUT, printed on Kodak Vision 2383, applied with post-chain",
+  "description": "A rich motion picture negative, printed look that resembles Fujifilm Eterna Vivid 500. Simulated from the stock's published datasheet curves with Spectral Film LUT, printed on Kodak Vision 2383, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -29,6 +29,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "Eterna 500 Vivid"
+    "stock": "Eterna Vivid 500"
   }
 }

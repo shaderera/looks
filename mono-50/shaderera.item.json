@@ -2,7 +2,7 @@
   "name": "mono-50",
   "type": "look",
   "title": "Mono 50",
-  "description": "A black-and-white film look that resembles Ilford PAN F Plus 50. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A black-and-white film look that resembles Ilford Pan F Plus 50. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -27,6 +27,6 @@
   ],
   "resembles": {
     "maker": "Ilford",
-    "stock": "PAN F Plus 50"
+    "stock": "Pan F Plus 50"
   }
 }

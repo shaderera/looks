@@ -1,4 +1,4 @@
-A colour negative film, printed look that resembles Fujifilm Superia X-Tra 400.
+A colour negative film, printed look that resembles Fujifilm Superia X-TRA 400.
 
 ```ts
 import look from '../looks/negative-400-5.json'

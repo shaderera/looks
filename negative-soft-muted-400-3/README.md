@@ -1,4 +1,4 @@
-A soft, muted colour negative film, printed look that resembles CineStill CineStill 400D.
+A soft, muted colour negative film, printed look that resembles CineStill 400D.
 
 ```ts
 import look from '../looks/negative-soft-muted-400-3.json'
