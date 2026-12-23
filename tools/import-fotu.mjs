@@ -132,7 +132,7 @@ for (const l of looks) {
     `${JSON.stringify({ lut: { path: `looks/${name}.cube`, strength: 1 } }, null, 2)}\n`,
   )
   const what = l.traits.length ? `A ${l.traits.join(', ')} ${KIND_WORDS[l.kind]}` : `A ${KIND_WORDS[l.kind]}`
-  const like = l.resembles ? ` that resembles ${l.resembles.maker} ${l.resembles.stock}` : ` after Fotufilm's ${s.name}`
+  const like = l.resembles ? ` that resembles ${l.resembles.stock.startsWith(l.resembles.maker) ? '' : `${l.resembles.maker} `}${l.resembles.stock}` : ` after Fotufilm's ${s.name}`
   const caption = `${what} look${like}.`
   const printed = s.print ? `, printed on ${s.print}` : ''
   const origin = `https://github.com/DhaliwalX/fotufilm-engine/blob/${commit}/Sources/FotufilmCore/Stocks/${s.id}.json`

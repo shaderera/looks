@@ -10,11 +10,17 @@ look's files into your project, where they are yours to change. Adding a look ch
 until your film's code calls it. See
 [ADR 0026](https://github.com/shaderera/shaderera/blob/main/docs/adr/0026-looks.md).
 
-`warm-negative` is made by the Shaderera team (MIT). The other 347 are the HaldCLUTs of Pat David's
-film simulation collection ([NatronGitHub/clut](https://github.com/NatronGitHub/clut), CC BY-SA 4.0),
-one look each, unchanged, made by `tools/import-clut.mjs` (`node tools/import-clut.mjs <clut>
-<shaderera>`), which names each by what it is and how its LUT measures; `tools/clut-looks.tsv` lists
-them with the stock each resembles.
+`warm-negative` is made by the Shaderera team (MIT). The other 502 come from
+five open sources, each made into looks by a script in `tools/`, which names a look by what it is
+and how its LUT measures:
+
+| Looks | Source | Licence | Script |
+|---|---|---|---|
+| 347 | Pat David's film simulation HaldCLUTs, [NatronGitHub/clut](https://github.com/NatronGitHub/clut) | CC BY-SA 4.0 | `import-clut.mjs` |
+| 53 | [t3mujinpack](https://github.com/t3mujinpack/t3mujinpack), by João Almeida | MIT | `import-t3mujin.mjs` |
+| 47 | [Fotufilm](https://github.com/DhaliwalX/fotufilm-engine)'s film profiles, rendered with Spectral Film LUT | CC BY-SA 4.0 | `import-fotu.mjs` |
+| 45 | [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut), by Jan Lohse | MIT | `import-spectral.mjs` |
+| 10 | [Imprint](https://github.com/luqie0106/Imprint)'s compact camera modes | Apache-2.0 | `import-imprint.mjs` |
 
 ## Layout
 

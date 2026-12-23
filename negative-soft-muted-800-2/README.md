@@ -1,4 +1,4 @@
-A soft, muted colour negative film, printed look that resembles CineStill CineStill 800T.
+A soft, muted colour negative film, printed look that resembles CineStill 800T.
 
 ```ts
 import look from '../looks/negative-soft-muted-800-2.json'
