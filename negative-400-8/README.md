@@ -1,4 +1,4 @@
-A colour negative film, printed look that resembles Fujifilm PRO 400H.
+A colour negative film, printed look that resembles Fujifilm Pro 400H.
 
 ```ts
 import look from '../looks/negative-400-8.json'

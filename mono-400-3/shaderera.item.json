@@ -2,7 +2,7 @@
   "name": "mono-400-3",
   "type": "look",
   "title": "Mono 400 3",
-  "description": "A black-and-white film look that resembles Kodak T-Max 400. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A black-and-white film look that resembles Kodak T-MAX 400. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -27,6 +27,6 @@
   ],
   "resembles": {
     "maker": "Kodak",
-    "stock": "T-Max 400"
+    "stock": "T-MAX 400"
   }
 }

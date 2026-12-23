@@ -2,7 +2,7 @@
   "name": "negative-warm-faded-800-plus2",
   "type": "look",
   "title": "Negative warm faded 800 plus2",
-  "description": "A warm, faded colour negative film look that resembles Fujifilm 800Z ++. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A warm, faded colour negative film look that resembles Fujifilm Pro 800Z ++. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -29,6 +29,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "800Z ++"
+    "stock": "Pro 800Z ++"
   }
 }

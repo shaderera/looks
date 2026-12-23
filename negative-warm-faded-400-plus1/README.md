@@ -1,4 +1,4 @@
-A warm, faded colour negative film look that resembles Fujifilm 400H +.
+A warm, faded colour negative film look that resembles Fujifilm Pro 400H +.
 
 ```ts
 import look from '../looks/negative-warm-faded-400-plus1.json'

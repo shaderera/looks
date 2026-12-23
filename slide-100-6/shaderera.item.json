@@ -2,7 +2,7 @@
   "name": "slide-100-6",
   "type": "look",
   "title": "Slide 100 6",
-  "description": "A colour slide film look that resembles Kodak E-100 GX Ektachrome 100. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A colour slide film look that resembles Kodak Ektachrome 100 GX. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -27,6 +27,6 @@
   ],
   "resembles": {
     "maker": "Kodak",
-    "stock": "E-100 GX Ektachrome 100"
+    "stock": "Ektachrome 100 GX"
   }
 }

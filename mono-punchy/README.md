@@ -1,4 +1,4 @@
-A punchy black-and-white film look that resembles Kodak HIE (HS Infra).
+A punchy black-and-white film look that resembles Kodak HIE.
 
 ```ts
 import look from '../looks/mono-punchy.json'

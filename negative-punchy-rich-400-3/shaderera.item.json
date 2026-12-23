@@ -2,7 +2,7 @@
   "name": "negative-punchy-rich-400-3",
   "type": "look",
   "title": "Negative punchy rich 400 3",
-  "description": "A punchy, rich colour negative film look that resembles Kodak Ultra Max 400. A HaldCLUT of a t3mujinpack darktable style, applied with post-chain",
+  "description": "A punchy, rich colour negative film look that resembles Kodak UltraMax 400. A HaldCLUT of a t3mujinpack darktable style, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -30,6 +30,6 @@
   ],
   "resembles": {
     "maker": "Kodak",
-    "stock": "Ultra Max 400"
+    "stock": "UltraMax 400"
   }
 }

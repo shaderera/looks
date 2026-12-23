@@ -1,4 +1,4 @@
-A soft motion picture negative, printed look that resembles Kodak VERITA 200D.
+A soft motion picture negative, printed look that resembles Kodak Verita 200D.
 
 ```ts
 import look from '../looks/cine-soft-200-2.json'

@@ -1,4 +1,4 @@
-A punchy black-and-white film look that resembles Kodak T-Max 3200.
+A punchy black-and-white film look that resembles Kodak T-MAX 3200.
 
 ```ts
 import look from '../looks/mono-punchy-3200-3.json'
@@ -16,5 +16,5 @@ The LUT is a display LUT: sRGB in and out. Give the look a `tonemap` (`agx` or `
 `looks/mono-punchy-3200-3.json` when your frame has light over white, or the LUT sees it clipped; lower
 `lut.strength` to show less of it. `post-chain`'s README has every setting.
 
-Source: [t3mujinpack - Black and White_Kodak T-Max 3200.dtstyle](https://github.com/t3mujinpack/t3mujinpack/blob/0b421f3e25209ed78253d1724a29cc6255c5e7fe/t3mujinpack%20-%20Black%20and%20White_Kodak%20T-Max%203200.dtstyle) from t3mujinpack by João Almeida, MIT; the LUT is the pack's own HaldCLUT of this style, unchanged.
+Source: [t3mujinpack - Black and White_Kodak T-MAX 3200.dtstyle](https://github.com/t3mujinpack/t3mujinpack/blob/0b421f3e25209ed78253d1724a29cc6255c5e7fe/t3mujinpack%20-%20Black%20and%20White_Kodak%20T-Max%203200.dtstyle) from t3mujinpack by João Almeida, MIT; the LUT is the pack's own HaldCLUT of this style, unchanged.
 Kodak did not make or endorse it.

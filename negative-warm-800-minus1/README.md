@@ -1,4 +1,4 @@
-A warm colour negative film look that resembles Fujifilm 800Z -.
+A warm colour negative film look that resembles Fujifilm Pro 800Z -.
 
 ```ts
 import look from '../looks/negative-warm-800-minus1.json'

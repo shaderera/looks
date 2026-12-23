@@ -2,7 +2,7 @@
   "name": "mono-punchy-3200-3",
   "type": "look",
   "title": "Mono punchy 3200 3",
-  "description": "A punchy black-and-white film look that resembles Kodak T-Max 3200. A HaldCLUT of a t3mujinpack darktable style, applied with post-chain",
+  "description": "A punchy black-and-white film look that resembles Kodak T-MAX 3200. A HaldCLUT of a t3mujinpack darktable style, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -29,6 +29,6 @@
   ],
   "resembles": {
     "maker": "Kodak",
-    "stock": "T-Max 3200"
+    "stock": "T-MAX 3200"
   }
 }

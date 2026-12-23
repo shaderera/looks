@@ -2,7 +2,7 @@
   "name": "negative-400-5",
   "type": "look",
   "title": "Negative 400 5",
-  "description": "A colour negative film, printed look that resembles Fujifilm Superia X-Tra 400. Simulated from the stock's published datasheet curves with Spectral Film LUT, printed on Kodak Vision 2383, applied with post-chain",
+  "description": "A colour negative film, printed look that resembles Fujifilm Superia X-TRA 400. Simulated from the stock's published datasheet curves with Spectral Film LUT, printed on Kodak Vision 2383, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -28,6 +28,6 @@
   ],
   "resembles": {
     "maker": "Fujifilm",
-    "stock": "Superia X-Tra 400"
+    "stock": "Superia X-TRA 400"
   }
 }

@@ -1,4 +1,4 @@
-A black-and-white film look that resembles Kodak T-Max 400.
+A black-and-white film look that resembles Kodak T-MAX 400.
 
 ```ts
 import look from '../looks/mono-400-3.json'

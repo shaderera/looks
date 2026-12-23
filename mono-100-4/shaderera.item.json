@@ -2,7 +2,7 @@
   "name": "mono-100-4",
   "type": "look",
   "title": "Mono 100 4",
-  "description": "A black-and-white film look that resembles Kodak T-Max 100. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
+  "description": "A black-and-white film look that resembles Kodak T-MAX 100. A HaldCLUT from Pat David's film simulation collection, applied with post-chain",
   "category": "Color",
   "tags": [
     "film",
@@ -27,6 +27,6 @@
   ],
   "resembles": {
     "maker": "Kodak",
-    "stock": "T-Max 100"
+    "stock": "T-MAX 100"
   }
 }

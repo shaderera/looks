@@ -1,4 +1,4 @@
-A soft, muted colour negative film, printed look that resembles Kodak Ultramax 400.
+A soft, muted colour negative film, printed look that resembles Kodak UltraMax 400.
 
 ```ts
 import look from '../looks/negative-soft-muted-400-2.json'
@@ -16,5 +16,5 @@ The LUT is a display LUT: sRGB in and out. Give the look a `tonemap` (`agx` or `
 `looks/negative-soft-muted-400-2.json` when your frame has light over white, or the LUT sees it clipped; lower
 `lut.strength` to show less of it. `post-chain`'s README has every setting.
 
-Made with [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut/tree/ab50bea7e67bece2156e3f3659af159991b05530) by Jan Lohse (MIT), which simulates Kodak Ultramax 400 from its
+Made with [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut/tree/ab50bea7e67bece2156e3f3659af159991b05530) by Jan Lohse (MIT), which simulates Kodak UltraMax 400 from its
 published datasheet curves, printed on Kodak Vision 2383. It is a simulation: Kodak did not make or endorse it.

@@ -1,4 +1,4 @@
-A black-and-white film look that resembles Ilford PAN F Plus 50.
+A black-and-white film look that resembles Ilford Pan F Plus 50.
 
 ```ts
 import look from '../looks/mono-50.json'

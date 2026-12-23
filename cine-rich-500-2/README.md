@@ -1,4 +1,4 @@
-A rich motion picture negative, printed look that resembles Fujifilm Eterna 500 Vivid.
+A rich motion picture negative, printed look that resembles Fujifilm Eterna Vivid 500.
 
 ```ts
 import look from '../looks/cine-rich-500-2.json'
